@@ -1,0 +1,74 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0a0a0a"/>
+      <stop offset="55%" stop-color="#0f1419"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background & Subtle Grid -->
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="15.5" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <!-- Top Accent Line -->
+  <rect x="48" y="36" width="84" height="3" rx="1.5" fill="url(#accent)"/>
+
+  <!-- Status Pill -->
+  <rect x="920" y="30" width="232" height="28" rx="14" fill="#10b981" fill-opacity="0.1" stroke="#10b981" stroke-opacity="0.35"/>
+  <circle cx="938" cy="44" r="4" fill="#10b981"/>
+  <text x="952" y="48" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">CLUSTER: TEHRAN-01 // ONLINE</text>
+
+  <!-- Main Brand Title -->
+  <text x="48" y="108" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="46" font-weight="800" letter-spacing="-1">KAREN CODE</text>
+  <text x="362" y="106" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, Tahoma, sans-serif" font-size="26" font-weight="600">کارن کد</text>
+
+  <!-- Tagline -->
+  <text x="48" y="150" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="20" font-weight="500">We Build Software That Automates Your Business.</text>
+  <text x="48" y="180" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">B2B Digital Transformation  ·  Intelligent Automation  ·  Cloud SaaS  ·  AI Engineering</text>
+
+  <!-- Terminal Snippet Box (Right Side) -->
+  <rect x="740" y="92" width="412" height="176" rx="10" fill="#05070a" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="760" cy="110" r="4.5" fill="#ef4444" fill-opacity="0.8"/>
+  <circle cx="776" cy="110" r="4.5" fill="#f59e0b" fill-opacity="0.8"/>
+  <circle cx="792" cy="110" r="4.5" fill="#10b981" fill-opacity="0.8"/>
+  <text x="812" y="114" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">~/karen-code/automation.py</text>
+  <line x1="740" y1="126" x2="1152" y2="126" stroke="#1e293b" stroke-width="1"/>
+
+  <text x="758" y="150" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5"><tspan fill="#38bdf8">class</tspan> <tspan fill="#e2e8f0">WorkflowEngine</tspan>:</text>
+  <text x="774" y="172" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">self.pipeline = <tspan fill="#10b981">Pipeline</tspan>()</text>
+  <text x="774" y="194" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">self.agent    = <tspan fill="#10b981">Agent</tspan>(<tspan fill="#fbbf24">"gpt-4o"</tspan>)</text>
+  <text x="758" y="222" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">$ karencode status --direct</text>
+  <text x="758" y="244" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">[OK] Response SLA: &lt; 4 Hours  |  NDA Ready</text>
+
+  <!-- Bottom Tech Pills -->
+  <rect x="48" y="232" width="84" height="28" rx="6" fill="#111827" stroke="#1f2937"/>
+  <text x="90" y="250" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12">Python</text>
+
+  <rect x="142" y="232" width="84" height="28" rx="6" fill="#111827" stroke="#1f2937"/>
+  <text x="184" y="250" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12">Django</text>
+
+  <rect x="236" y="232" width="110" height="28" rx="6" fill="#111827" stroke="#1f2937"/>
+  <text x="291" y="250" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12">PostgreSQL</text>
+
+  <rect x="356" y="232" width="76" height="28" rx="6" fill="#111827" stroke="#1f2937"/>
+  <text x="394" y="250" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12">React</text>
+
+  <rect x="442" y="232" width="84" height="28" rx="6" fill="#111827" stroke="#1f2937"/>
+  <text x="484" y="250" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12">Docker</text>
+
+  <rect x="536" y="232" width="76" height="28" rx="6" fill="#111827" stroke="#1f2937"/>
+  <text x="574" y="250" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12">Redis</text>
+
+  <rect x="622" y="232" width="84" height="28" rx="6" fill="#111827" stroke="#10b981" stroke-opacity="0.4"/>
+  <text x="664" y="250" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="12">AI / RAG</text>
+</svg>
